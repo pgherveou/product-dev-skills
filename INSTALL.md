@@ -9,7 +9,7 @@
 ## Install via Plugin Marketplace (Recommended)
 
 ```
-/plugin marketplace add replghost/product-dev-skills
+/plugin marketplace add pgherveou/product-dev-skills
 /plugin install product-dev-skills
 ```
 
