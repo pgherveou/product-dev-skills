@@ -31,6 +31,8 @@ Then in any Claude Code session:
 /restack-pr 101           # Dispatch new integration-branch changes onto the stack
 /bastion                  # Get a ruthless code review
 /cleanup                  # Free disk space safely
+/hackmd-push docs/x.md    # Publish a markdown doc to HackMD
+/hackmd-pull <note-id>    # Pull HackMD edits back into the repo
 ```
 
 See [INSTALL.md](INSTALL.md) for detailed setup and customization.
@@ -50,6 +52,8 @@ See [INSTALL.md](INSTALL.md) for detailed setup and customization.
 | **bastion** | Demanding senior engineer code review persona |
 | **wwbs** | "What Would Bastion Say?" -- alias for `/bastion` |
 | **testing-patterns** | Testing patterns reference (auto-loads during test work) |
+| **hackmd-push** | Publish a repo markdown doc to HackMD (rewrites image paths to GitHub Pages URLs) |
+| **hackmd-pull** | Pull a HackMD note back into the repo and rewrite Pages URLs to relative paths |
 
 ## How It Works
 
