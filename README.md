@@ -16,7 +16,7 @@ This is the system behind 446 PRs merged and 344 issues closed in 30 days (~15 P
 ## Quick Start
 
 ```
-/plugin marketplace add replghost/product-dev-skills
+/plugin marketplace add pgherveou/product-dev-skills
 /plugin install product-dev-skills
 ```
 
